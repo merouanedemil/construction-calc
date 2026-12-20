@@ -1,0 +1,1 @@
+{"description":"Dependency-free quantity calculators for construction estimating (metric, Quebec-aware)","exports":{".":"./src/index.js"},"keywords":["construction","estimating","quantity-takeoff","concrete","earthwork","rebar","quebec"],"license":"MIT","main":"src/index.js","name":"construction-calc","scripts":{"test":"node --test"},"type":"module","version":"1.0.0"}
